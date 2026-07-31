@@ -16,7 +16,7 @@ dependencies = []
 numerical = ["numpy", "scipy"]
 torch = ["torch"]
 data = ["pandas", "pyarrow", "duckdb"]
-dev = ["pytest", "hypothesis", "ruff", "mypy"]
+dev = ["pytest", "hypothesis", "ruff==0.15.22", "mypy"]
 lseg = ["lseg-data", "pandas"]
 
 [tool.setuptools.packages.find]
